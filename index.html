@@ -342,10 +342,12 @@ p,li,dd,.sub{text-wrap:pretty}
 
 
 
+
 .mkcat{background:var(--white)}
 #mk-track .mkc{flex:0 0 calc((100% - 42px)/4);scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:inherit}
 #mk-track .mkc img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;box-shadow:0 10px 26px rgba(74,31,35,.10);display:block}
 .mkp{font:400 24px var(--serif);color:var(--wine);margin:12px 0 4px}
+.mkp s{font-size:16px;color:#a88f8c;margin-right:6px;text-decoration-thickness:1px}
 .mkb{font:500 15px 'Jost',sans-serif;color:var(--rose);text-decoration:underline}
 @media(max-width:860px){#mk-track .mkc{flex:0 0 72%}}
 </style>
@@ -474,23 +476,24 @@ p,li,dd,.sub{text-wrap:pretty}
 
 
 
+
 <section class="mkcat" id="mk">
   <div class="wrap">
     <span class="eyebrow">мастер-классы и гайды</span>
     <h2>Учись в своём темпе —<span class="acc">мастер-классы и гайды</span></h2>
     <p class="sub">Короткие форматы, которые можно пройти сразу после оплаты. Нажмите на карточку, чтобы узнать подробности.</p>
     <div class="carousel" id="mk-track">
-      <a class="mkc" href="mk/bubbles-box/"><img src="mk/img/bubbles-box.webp" alt="Мастер-класс «Bubbles BOX»" loading="lazy"><span class="mkp">4 900 ₽</span><span class="mkb">Подробнее</span></a>
+      <a class="mkc" href="mk/bubbles-box/"><img src="mk/img/bubbles-box.webp" alt="Мастер-класс «Bubbles BOX»" loading="lazy"><span class="mkp"><s>5 500 ₽</s> 3 300 ₽</span><span class="mkb">Подробнее</span></a>
       <a class="mkc" href="mk/tkani-v-dekore/"><img src="mk/img/tkani-v-dekore.webp" alt="Мастер-класс «Ткани в декоре»" loading="lazy"><span class="mkp">4 900 ₽</span><span class="mkb">Подробнее</span></a>
       <a class="mkc" href="mk/bubbles-ot-a-do-ya/"><img src="mk/img/bubbles-ot-a-do-ya.webp" alt="Мастер-класс «Bubbles «от А до Я»»" loading="lazy"><span class="mkp">6 900 ₽</span><span class="mkb">Подробнее</span></a>
       <a class="mkc" href="mk/fotosemka/"><img src="mk/img/fotosemka.webp" alt="Мастер-класс «Фотосъёмка воздушных шаров»" loading="lazy"><span class="mkp">3 900 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/mini-fotozony/"><img src="mk/img/mini-fotozony.webp" alt="Мастер-класс «Мини-фотозоны»" loading="lazy"><span class="mkp">5 500 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/bukety-iz-sharov/"><img src="mk/img/bukety-iz-sharov.webp" alt="Мастер-класс «Букеты из шаров»" loading="lazy"><span class="mkp">2 900 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/bubbles-box-novogodniy/"><img src="mk/img/bubbles-box-novogodniy.webp" alt="Мастер-класс «Баблс бокс новогодний»" loading="lazy"><span class="mkp">2 500 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/den-materi/"><img src="mk/img/den-materi.webp" alt="Мастер-класс «Ко Дню матери»" loading="lazy"><span class="mkp">4 500 ₽</span><span class="mkb">Подробнее</span></a>
+      <a class="mkc" href="mk/mini-fotozony/"><img src="mk/img/mini-fotozony.webp" alt="Мастер-класс «Мини-фотозоны»" loading="lazy"><span class="mkp"><s>5 500 ₽</s> 2 900 ₽</span><span class="mkb">Подробнее</span></a>
+      <a class="mkc" href="mk/bukety-iz-sharov/"><img src="mk/img/bukety-iz-sharov.webp" alt="Мастер-класс «Букеты из шаров»" loading="lazy"><span class="mkp"><s>2 900 ₽</s> 1 500 ₽</span><span class="mkb">Подробнее</span></a>
+      <a class="mkc" href="mk/bubbles-box-novogodniy/"><img src="mk/img/bubbles-box-novogodniy.webp" alt="Мастер-класс «Баблс бокс новогодний»" loading="lazy"><span class="mkp"><s>2 500 ₽</s> 990 ₽</span><span class="mkb">Подробнее</span></a>
+      <a class="mkc" href="mk/den-materi/"><img src="mk/img/den-materi.webp" alt="Мастер-класс «Mother»" loading="lazy"><span class="mkp"><s>4 500 ₽</s> 2 500 ₽</span><span class="mkb">Подробнее</span></a>
       <a class="mkc" href="mk/upakovka-podarkov/"><img src="mk/img/upakovka-podarkov.webp" alt="Мастер-класс «Упаковка подарков»" loading="lazy"><span class="mkp">1 990 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/kartinki-na-sharah/"><img src="mk/img/kartinki-na-sharah.webp" alt="Гайд «Картинки на шарах»" loading="lazy"><span class="mkp">1 590 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/gender-shar/"><img src="mk/img/gender-shar.webp" alt="Гайд «Гендер-шар»" loading="lazy"><span class="mkp">1 590 ₽</span><span class="mkb">Подробнее</span></a>
+      <a class="mkc" href="mk/kartinki-na-sharah/"><img src="mk/img/kartinki-na-sharah.webp" alt="Гайд «Картинки на шарах»" loading="lazy"><span class="mkp"><s>2 000 ₽</s> 990 ₽</span><span class="mkb">Подробнее</span></a>
+      <a class="mkc" href="mk/gender-shar/"><img src="mk/img/gender-shar.webp" alt="Гайд «Гендер-шар»" loading="lazy"><span class="mkp"><s>2 000 ₽</s> 990 ₽</span><span class="mkb">Подробнее</span></a>
     </div>
     <div class="cnav c"><button type="button" data-t="mk-track" data-d="-1" aria-label="Назад">←</button><button type="button" data-t="mk-track" data-d="1" aria-label="Вперёд">→</button></div>
   </div>
