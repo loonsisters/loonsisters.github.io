@@ -343,13 +343,31 @@ p,li,dd,.sub{text-wrap:pretty}
 
 
 
-.mkcat{background:var(--white)}
-#mk-track .mkc{flex:0 0 calc((100% - 42px)/4);scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:inherit}
-#mk-track .mkc img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;box-shadow:0 10px 26px rgba(74,31,35,.10);display:block}
-.mkp{font:400 24px var(--serif);color:var(--wine);margin:12px 0 4px}
-.mkp s{font-size:16px;color:#a88f8c;margin-right:6px;text-decoration-thickness:1px}
-.mkb{font:500 15px 'Jost',sans-serif;color:var(--rose);text-decoration:underline}
-@media(max-width:860px){#mk-track .mkc{flex:0 0 72%}}
+
+
+
+
+
+
+
+/*mklink*/
+.mklink{padding:34px 0 30px;text-align:center}.mklink a{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;border:1.5px solid var(--rose);color:var(--rose);text-decoration:none;font:500 16px Jost,sans-serif}.mklink a:hover{background:var(--rose);color:#fff}
+/*end mklink*/
+
+/*menu*/
+.burger{display:none;width:44px;height:44px;border:0;background:transparent;padding:10px;cursor:pointer;flex-direction:column;justify-content:center;gap:5px}
+.burger span{display:block;height:2px;background:var(--wine);border-radius:2px}
+.mmenu{position:fixed;inset:0;z-index:60;background:rgba(74,31,35,.35);opacity:0;pointer-events:none;transition:opacity .25s}
+.mmenu.on{opacity:1;pointer-events:auto}
+.mm-in{position:absolute;top:0;left:0;bottom:0;width:min(84vw,340px);background:#F7F2EC;padding:70px 28px 28px;display:flex;flex-direction:column;gap:4px;transform:translateX(-100%);transition:transform .3s;box-shadow:10px 0 40px rgba(74,31,35,.15)}
+.mmenu.on .mm-in{transform:none}
+.mm-in a:not(.btn){font:400 22px/1.25 var(--serif);color:var(--ink);text-decoration:none;padding:12px 0;border-bottom:1px solid #eadbd3}
+.mm-in .mm-mk{color:var(--rose)}
+.mm-in .btn{margin-top:24px;justify-content:center}
+.mm-x{position:absolute;top:14px;right:16px;width:44px;height:44px;border:0;background:transparent;font-size:34px;line-height:1;color:var(--wine);cursor:pointer}
+@media(max-width:1000px){.burger{display:flex}.bar{justify-content:space-between!important}}
+@media(max-width:520px){header{display:block!important}header .bar{padding-top:6px;padding-bottom:6px}header .btn.soft{min-height:40px;padding:0 16px;font-size:14px}}
+/*end menu*/
 </style>
 </head>
 <body>
@@ -357,11 +375,15 @@ p,li,dd,.sub{text-wrap:pretty}
 
 <header>
   <div class="wrap bar">
-    <nav class="nav" aria-label="Меню"><a href="#about">О школе</a><a href="#course">Курс</a><a href="#works">Работы учениц</a></nav>
+    <button class="burger" type="button" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="Меню"><a href="#about">О школе</a><a href="#course">Курс</a><a href="#works">Работы учениц</a><a href="#reviews">Отзывы</a><a href="mk/">Мастер-классы</a></nav>
     <a class="btn soft" href="https://t.me/m/UMxfyUI1NDYy" target="_blank" rel="noopener">Получить презентацию</a>
   </div>
 </header>
 
+<div class="mmenu" aria-hidden="true"><div class="mm-in"><button class="mm-x" type="button" aria-label="Закрыть меню">×</button>
+<a href="#about">О школе</a><a href="#course">Курс «Аэродизайнер»</a><a href="#works">Работы учениц</a><a href="#reviews">Отзывы</a><a class="mm-mk" href="mk/">Мастер-классы и гайды</a>
+<a class="btn" href="https://t.me/m/UMxfyUI1NDYy" target="_blank" rel="noopener">Получить презентацию</a></div></div><!--/mmenu-->
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
@@ -477,27 +499,12 @@ p,li,dd,.sub{text-wrap:pretty}
 
 
 
-<section class="mkcat" id="mk">
-  <div class="wrap">
-    <span class="eyebrow">мастер-классы и гайды</span>
-    <h2>Учись в своём темпе —<span class="acc">мастер-классы и гайды</span></h2>
-    <p class="sub">Короткие форматы, которые можно пройти сразу после оплаты. Нажмите на карточку, чтобы узнать подробности.</p>
-    <div class="carousel" id="mk-track">
-      <a class="mkc" href="mk/bubbles-box/"><img src="mk/img/bubbles-box.webp" alt="Мастер-класс «Bubbles BOX»" loading="lazy"><span class="mkp"><s>5 500 ₽</s> 3 300 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/tkani-v-dekore/"><img src="mk/img/tkani-v-dekore.webp" alt="Мастер-класс «Ткани в декоре»" loading="lazy"><span class="mkp">4 900 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/bubbles-ot-a-do-ya/"><img src="mk/img/bubbles-ot-a-do-ya.webp" alt="Мастер-класс «Bubbles «от А до Я»»" loading="lazy"><span class="mkp">6 900 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/fotosemka/"><img src="mk/img/fotosemka.webp" alt="Мастер-класс «Фотосъёмка воздушных шаров»" loading="lazy"><span class="mkp">3 900 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/mini-fotozony/"><img src="mk/img/mini-fotozony.webp" alt="Мастер-класс «Мини-фотозоны»" loading="lazy"><span class="mkp"><s>5 500 ₽</s> 2 900 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/bukety-iz-sharov/"><img src="mk/img/bukety-iz-sharov.webp" alt="Мастер-класс «Букеты из шаров»" loading="lazy"><span class="mkp"><s>2 900 ₽</s> 1 500 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/bubbles-box-novogodniy/"><img src="mk/img/bubbles-box-novogodniy.webp" alt="Мастер-класс «Баблс бокс новогодний»" loading="lazy"><span class="mkp"><s>2 500 ₽</s> 990 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/den-materi/"><img src="mk/img/den-materi.webp" alt="Мастер-класс «Mother»" loading="lazy"><span class="mkp"><s>4 500 ₽</s> 2 500 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/upakovka-podarkov/"><img src="mk/img/upakovka-podarkov.webp" alt="Мастер-класс «Упаковка подарков»" loading="lazy"><span class="mkp">1 990 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/kartinki-na-sharah/"><img src="mk/img/kartinki-na-sharah.webp" alt="Гайд «Картинки на шарах»" loading="lazy"><span class="mkp"><s>2 000 ₽</s> 990 ₽</span><span class="mkb">Подробнее</span></a>
-      <a class="mkc" href="mk/gender-shar/"><img src="mk/img/gender-shar.webp" alt="Гайд «Гендер-шар»" loading="lazy"><span class="mkp"><s>2 000 ₽</s> 990 ₽</span><span class="mkb">Подробнее</span></a>
-    </div>
-    <div class="cnav c"><button type="button" data-t="mk-track" data-d="-1" aria-label="Назад">←</button><button type="button" data-t="mk-track" data-d="1" aria-label="Вперёд">→</button></div>
-  </div>
-</section>
+
+
+
+
+
+
 
 <section class="clients">
   <div class="wrap cl-grid">
@@ -562,6 +569,7 @@ p,li,dd,.sub{text-wrap:pretty}
 
 <dialog id="zoom" aria-label="История ученицы"><button class="x" type="button" aria-label="Закрыть">×</button><img id="zoom-img" alt="История ученицы"></dialog>
 
+<section class="mklink"><div class="wrap"><a href="mk/">Наши мастер-классы и гайды →</a></div></section>
 <footer>
   <div class="wrap">
     <div class="foot">
@@ -671,5 +679,8 @@ p,li,dd,.sub{text-wrap:pretty}
   z.addEventListener('click', e => { if (e.target === z) z.close(); });
 }
 </script>
+<script>/*menu*/(function(){var m=document.querySelector('.mmenu'),b=document.querySelector('.burger');if(!m||!b)return;
+function o(v){m.classList.toggle('on',v);m.setAttribute('aria-hidden',v?'false':'true');document.body.style.overflow=v?'hidden':''}
+b.addEventListener('click',function(){o(true)});m.addEventListener('click',function(e){if(e.target===m||e.target.closest('.mm-x')||e.target.closest('a'))o(false)});})();</script>
 </body>
 </html>
